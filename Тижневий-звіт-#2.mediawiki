@@ -1,0 +1,4 @@
+* Дослідила функціональні можливості [https://www.alphavantage.co/ Alpha Vantage API], котру було вибрано для роботи з проектом
+* Розпочала курс [https://edx.prometheus.org.ua/courses/IRF/ML101/2016_T3/info Машинне навчання] на платформі Prometheus
+* Знайшла радника з питань економічно-теоретичної частини проекту
+* Розробила приклад використання [https://www.alphavantage.co/ Alpha Vantage API]
