@@ -1,0 +1,1 @@
+Використовуватиметься бібліотека json для обробки файлу, завантаженого з [https://www.alphavantage.co/ Alpha Vantage API]
